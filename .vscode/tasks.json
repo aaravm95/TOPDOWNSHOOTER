@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run TopDownShooter",
+            "type": "process",
+            "command": "${config:pixelbyte.love2d.path}",
+            "args": [
+                "${workspaceFolder}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "clear": true,
+                "panel": "dedicated",
+                "reveal": "never"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
